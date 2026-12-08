@@ -24,7 +24,7 @@ MSc in AI Systems (EPITA, Paris) · 4+ years of AI in production · English, Fre
 
 | Project | What it shows |
 | --- | --- |
-| [TableTalk](https://github.com/Patrick844/chat-with-database) | Self-configuring, multi-agent text-to-SQL with RAG, guardrails and an evaluation suite |
+| [TableTalk](https://github.com/Patrick844/tabletalk) | Self-configuring, multi-agent text-to-SQL with RAG, guardrails and an evaluation suite |
 | [SYD](https://github.com/Patrick844/syd-llm-evaluator) | Health RAG assistant that cites every answer, with a safety guardrail and LLM evaluator |
 | [PDF Form Translator](https://github.com/Patrick844/document-extraction-and-translation) | Document AI: OCR, extraction and layout-preserving translation of PDF forms |
 | [PPTX Translator](https://github.com/Patrick844/ppt-translation) | Translates decks while keeping layout, native charts and text inside chart images |
